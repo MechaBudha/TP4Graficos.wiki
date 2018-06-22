@@ -1,6 +1,6 @@
 This library serves the functionality of keeping a 10-entry scoreboard, including an int size score and a 3 char name for every position.
 
-Before using any function, the 'Init()' function must be called, just once is enough.
+On Ver 0.0.1 only, before using any function, the 'Init()' function must be called, just once. All other versions have no need or availability of this function.
 
 Functions:
 
